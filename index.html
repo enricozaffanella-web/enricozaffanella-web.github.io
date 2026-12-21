@@ -1,21 +1,38 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EZ Media Book Intelligence</title>
-<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:720px;margin:48px auto;padding:0 20px;line-height:1.6;color:#1a1a18}h1{font-size:28px}a{color:#8a5a00}</style>
+<meta name="description" content="EZ Media Book Intelligence: private keyword and book-market research tool of the independent publisher Enrico Zaffanella.">
+<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:48px auto;padding:0 20px;line-height:1.6;color:#1a1a18}h1{font-size:30px}h2{font-size:20px;margin-top:28px}a{color:#8a5a00}</style>
 </head>
 <body>
 <h1>EZ Media Book Intelligence</h1>
-<p>EZ Media Book Intelligence is an internal research tool of Enrico Zaffanella, an independent publisher based in Italy.
-It helps decide which practical how-to books are worth writing, by reading aggregated keyword statistics from the
-Google Ads API (Keyword Planner metrics of the publisher's own Google Ads account) and public bibliographic data from the Google Books API.</p>
-<p>The tool is used only by its owner. It has no public users, does not sell or share data, and does not run advertising campaigns.</p>
-<p><a href="privacy.html">Privacy policy</a> · Contact: enrico.zaffanella@gmail.com</p>
+<p><b>EZ Media Book Intelligence</b> is a private desktop research application owned and operated by <b>Enrico Zaffanella</b>, an independent
+book publisher based in Italy (contact: <a href="mailto:enrico.zaffanella@gmail.com">enrico.zaffanella@gmail.com</a>).</p>
+
+<h2>What the app does</h2>
+<p>The app helps its owner decide which practical how-to books (gardening, home maintenance, software for beginners, hobbies) are worth writing
+and publishing. It compares what people search for with the books that already exist, and keeps a local research archive on the owner's computer.</p>
+
+<h2>How the app uses Google APIs</h2>
+<ul>
+<li><b>Google Ads API</b> (KeywordPlanIdeaService): reads aggregated keyword statistics, such as average monthly searches and related keyword ideas,
+for the owner's own Google Ads account. The app does not create, edit or run advertising campaigns, and does not read billing data.</li>
+<li><b>Google Books API</b>: reads public bibliographic information (titles, authors, publishers, publication dates, ISBN, page counts).</li>
+</ul>
+<p>The app has a single user (its owner). It does not offer sign-in to other people, does not collect personal data, does not sell or share data,
+and does not use any Google user data for advertising. Data stays on the owner's computer. The use of information received from Google APIs
+adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Legal</h2>
+<p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a></p>
+
 <hr>
-<p lang="it"><b>Italiano.</b> EZ Media Book Intelligence è uno strumento interno di ricerca di Enrico Zaffanella, editore indipendente in Italia:
-legge statistiche aggregate sulle parole chiave (Google Ads API, dal proprio account) e dati bibliografici pubblici (Google Books API)
-per decidere quali manuali pratici scrivere. Nessun utente esterno, nessuna vendita o condivisione di dati, nessuna campagna pubblicitaria.</p>
+<p lang="it"><b>Italiano.</b> EZ Media Book Intelligence è un'applicazione privata di ricerca di Enrico Zaffanella, editore indipendente in Italia.
+Confronta le ricerche delle persone (statistiche aggregate della Google Ads API, dal proprio account Google Ads) con i libri esistenti
+(dati bibliografici pubblici della Google Books API) per decidere quali manuali pratici scrivere. Un solo utente, nessun dato personale raccolto,
+nessuna campagna pubblicitaria, nessuna vendita o condivisione di dati.</p>
 </body>
 </html>
